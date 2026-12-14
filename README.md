@@ -13,8 +13,8 @@ A tiny little corner of GitHub where I learned how to:
 
 ## Current Status
 - [x] created
-- [x]First Git commands practiced
-- []Become a Git wizard 🧙‍♀️
+- [x] First Git commands practiced
+- [] Become a Git wizard 🧙‍♀️
 
 ## A Little Note
 Every developer starts somewhere. This is mine!
